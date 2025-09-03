@@ -1,0 +1,57 @@
+@"
+# Node / package managers
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# React Native / Metro / Expo
+.expo/
+.expo-shared/
+dist/
+build/
+*.log
+
+# iOS
+ios/build/
+ios/DerivedData/
+ios/Pods/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xcuserstate
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+*.iml
+.android/
+local.properties
+
+# Bundles / Artifacts
+*.apk
+*.aab
+
+# IDEs / Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
+*.keystore
+*.jks
+"@ | Set-Content -Encoding UTF8 .gitignore
